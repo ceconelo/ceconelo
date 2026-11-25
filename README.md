@@ -42,21 +42,21 @@ Building with ❤️ Thiago Oliveira 👋🏽 Meet me!
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2830 commits        ███████░░░░░░░░░░░░░░░░░░   29.48 % 
-🌆 Daytime                3840 commits        ██████████░░░░░░░░░░░░░░░   40.00 % 
-🌃 Evening                2216 commits        ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-🌙 Night                  714 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
+🌞 Morning                2831 commits        ███████░░░░░░░░░░░░░░░░░░   29.47 % 
+🌆 Daytime                3842 commits        ██████████░░░░░░░░░░░░░░░   39.99 % 
+🌃 Evening                2220 commits        ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
+🌙 Night                  715 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1498 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
-Tuesday                  1489 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
-Wednesday                1227 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
-Thursday                 1570 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
-Friday                   1559 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-Saturday                 1108 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-Sunday                   1149 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
+Monday                   1498 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Tuesday                  1492 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+Wednesday                1227 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
+Thursday                 1570 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
+Friday                   1559 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+Saturday                 1108 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
+Sunday                   1154 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
 ```
 
 
@@ -66,14 +66,14 @@ Sunday                   1149 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    21 hrs 38 mins      █████████████████████████   98.07 % 
-JSON                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+Other                    21 hrs 21 mins      █████████████████████████   98.04 % 
+JSON                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
 
 🔥 Editors: 
-Chrome                   22 hrs 4 mins       █████████████████████████   100.00 % 
+Chrome                   21 hrs 46 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      22 hrs 4 mins       █████████████████████████   100.00 % 
+Mac                      21 hrs 46 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/11/2026 09:07:16 UTC
+ Last Updated on 25/11/2026 07:46:03 UTC
 <!--END_SECTION:waka-->
 
 ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
