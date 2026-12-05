@@ -19,19 +19,19 @@ Building with ❤️ Thiago Oliveira 👋🏽 Meet me!
 
 **🐱 My GitHub Data** 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C983%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C983%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-12%20hrs%204%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.00%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.01%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 403.4 kB Used in GitHub's Storage 
+> 📦 403.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,769 Contributions in the Year 2026
+> 🏆 1,788 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -42,21 +42,21 @@ Building with ❤️ Thiago Oliveira 👋🏽 Meet me!
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2833 commits        ███████░░░░░░░░░░░░░░░░░░   29.45 % 
-🌆 Daytime                3844 commits        ██████████░░░░░░░░░░░░░░░   39.96 % 
-🌃 Evening                2228 commits        ██████░░░░░░░░░░░░░░░░░░░   23.16 % 
-🌙 Night                  715 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
+🌞 Morning                2841 commits        ███████░░░░░░░░░░░░░░░░░░   29.48 % 
+🌆 Daytime                3851 commits        ██████████░░░░░░░░░░░░░░░   39.96 % 
+🌃 Evening                2230 commits        ██████░░░░░░░░░░░░░░░░░░░   23.14 % 
+🌙 Night                  715 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1502 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
-Tuesday                  1492 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
-Wednesday                1227 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
-Thursday                 1574 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-Friday                   1563 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
-Saturday                 1108 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
-Sunday                   1154 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Monday                   1502 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Tuesday                  1492 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
+Wednesday                1230 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Thursday                 1585 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
+Friday                   1566 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
+Saturday                 1108 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Sunday                   1154 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
 ```
 
 
@@ -66,14 +66,14 @@ Sunday                   1154 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    23 hrs 29 mins      █████████████████████████   99.25 % 
-JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+Other                    20 hrs 49 mins      █████████████████████████   99.28 % 
+JSON                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 🔥 Editors: 
-Chrome                   23 hrs 40 mins      █████████████████████████   100.00 % 
+Chrome                   20 hrs 58 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      23 hrs 40 mins      █████████████████████████   100.00 % 
+Mac                      20 hrs 58 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 00:26:49 UTC
+ Last Updated on 05/12/2026 06:51:33 UTC
 <!--END_SECTION:waka-->
 
 ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
