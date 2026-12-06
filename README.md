@@ -25,13 +25,13 @@ Building with ❤️ Thiago Oliveira 👋🏽 Meet me!
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.01%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.18%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 403.7 kB Used in GitHub's Storage 
+> 📦 403.8 kB Used in GitHub's Storage 
  > 
-> 🏆 1,788 Contributions in the Year 2026
+> 🏆 1,794 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -42,21 +42,21 @@ Building with ❤️ Thiago Oliveira 👋🏽 Meet me!
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2841 commits        ███████░░░░░░░░░░░░░░░░░░   29.48 % 
-🌆 Daytime                3851 commits        ██████████░░░░░░░░░░░░░░░   39.96 % 
-🌃 Evening                2230 commits        ██████░░░░░░░░░░░░░░░░░░░   23.14 % 
-🌙 Night                  715 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
+🌞 Morning                2861 commits        ███████░░░░░░░░░░░░░░░░░░   29.50 % 
+🌆 Daytime                3870 commits        ██████████░░░░░░░░░░░░░░░   39.90 % 
+🌃 Evening                2246 commits        ██████░░░░░░░░░░░░░░░░░░░   23.16 % 
+🌙 Night                  722 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1502 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
-Tuesday                  1492 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
-Wednesday                1230 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
-Thursday                 1585 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
-Friday                   1566 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
-Saturday                 1108 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
-Sunday                   1154 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
+Monday                   1517 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
+Tuesday                  1507 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+Wednesday                1238 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Thursday                 1588 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
+Friday                   1574 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+Saturday                 1115 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Sunday                   1160 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
 ```
 
 
@@ -66,14 +66,14 @@ Sunday                   1154 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    20 hrs 49 mins      █████████████████████████   99.28 % 
-JSON                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Other                    22 hrs 33 mins      █████████████████████████   99.07 % 
+JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 🔥 Editors: 
-Chrome                   20 hrs 58 mins      █████████████████████████   100.00 % 
+Chrome                   22 hrs 46 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      20 hrs 58 mins      █████████████████████████   100.00 % 
+Mac                      22 hrs 46 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 06:51:33 UTC
+ Last Updated on 06/12/2026 06:39:20 UTC
 <!--END_SECTION:waka-->
 
 ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
