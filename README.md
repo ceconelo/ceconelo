@@ -66,14 +66,14 @@ Sunday                   1198 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    20 hrs 32 mins      █████████████████████████   98.05 % 
-JSON                     24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+Other                    13 hrs 58 mins      ████████████████████████░   97.17 % 
+JSON                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
 
 🔥 Editors: 
-Chrome                   20 hrs 56 mins      █████████████████████████   100.00 % 
+Chrome                   14 hrs 22 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      20 hrs 56 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 05:12:16 UTC
+ Last Updated on 27/12/2026 04:59:47 UTC
 <!--END_SECTION:waka-->
 
 ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
