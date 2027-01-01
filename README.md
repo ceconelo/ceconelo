@@ -31,7 +31,7 @@ Building with ❤️ Thiago Oliveira 👋🏽 Meet me!
 
 > 📦 404.6 kB Used in GitHub's Storage 
  > 
-> 🏆 1,874 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -66,14 +66,14 @@ Sunday                   1198 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    4 hrs 43 mins       █████████████████████████   98.67 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
+Other                    5 hrs 57 mins       █████████████████████████   99.42 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
 
 🔥 Editors: 
-Chrome                   4 hrs 47 mins       █████████████████████████   100.00 % 
+Chrome                   5 hrs 59 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      4 hrs 47 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 05:40:57 UTC
+ Last Updated on 01/01/2027 06:00:21 UTC
 <!--END_SECTION:waka-->
 
 ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
